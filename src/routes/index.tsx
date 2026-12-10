@@ -28,7 +28,7 @@ import { Textarea } from "@/components/ui/textarea";
 import { Label } from "@/components/ui/label";
 import { toast } from "sonner";
 import { Toaster } from "@/components/ui/sonner";
-import cvAsset from "@/assets/cv.asset.json";
+const CV_URL = `${import.meta.env.BASE_URL.replace(/\/*$/, "/")}CV_Ianjaner_Beltran_Desarrollador_Java_SQL.pdf`;
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -212,7 +212,7 @@ function Index() {
               </a>
             ))}
           </nav>
-          <a href={cvAsset.url} download className="hidden md:inline-flex">
+          <a href={CV_URL} download className="hidden md:inline-flex">
             <Button size="sm" variant="outline" className="border-primary/40 hover:border-primary">
               <Download className="mr-1.5 h-4 w-4" /> CV
             </Button>
@@ -242,7 +242,7 @@ function Index() {
                   {n.label}
                 </a>
               ))}
-              <a href={cvAsset.url} download className="mt-2">
+              <a href={CV_URL} download className="mt-2">
                 <Button size="sm" className="w-full">
                   <Download className="mr-1.5 h-4 w-4" /> Descargar CV
                 </Button>
@@ -281,7 +281,7 @@ function Index() {
                 Ver proyectos <ArrowRight className="ml-2 h-4 w-4" />
               </Button>
             </a>
-            <a href={cvAsset.url} download>
+            <a href={CV_URL} download>
               <Button size="lg" variant="outline" className="border-primary/40 hover:border-primary hover:bg-primary/10">
                 <Download className="mr-2 h-4 w-4" /> Descargar CV
               </Button>
