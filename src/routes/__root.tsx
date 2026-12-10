@@ -79,18 +79,10 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Ianjaner Beltran — Backend Developer" },
-      { name: "description", content: "Portafolio de Ianjaner Beltran, Desarrollador Backend Junior especializado en Java, Spring Boot y arquitectura de microservicios." },
-      { name: "author", content: "Ianjaner Beltran" },
-      { property: "og:title", content: "Ianjaner Beltran — Backend Developer" },
-      { property: "og:description", content: "Portafolio de Ianjaner Beltran, Desarrollador Backend Junior especializado en Java, Spring Boot y arquitectura de microservicios." },
+      { name: "author", content: "Ianjaner Beltrán" },
       { property: "og:type", content: "website" },
+      { property: "og:site_name", content: "Portafolio de Ianjaner Beltrán" },
       { name: "twitter:card", content: "summary" },
-      { name: "twitter:site", content: "@Lovable" },
-      { name: "twitter:title", content: "Ianjaner Beltran — Backend Developer" },
-      { name: "twitter:description", content: "Portafolio de Ianjaner Beltran, Desarrollador Backend Junior especializado en Java, Spring Boot y arquitectura de microservicios." },
-      { property: "og:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/e158afd5-0b5a-402f-a290-83753bb69993/id-preview-fc263f08--be2f3cc0-092b-428e-8c27-5a5fbccf899e.lovable.app-1781936056772.png" },
-      { name: "twitter:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/e158afd5-0b5a-402f-a290-83753bb69993/id-preview-fc263f08--be2f3cc0-092b-428e-8c27-5a5fbccf899e.lovable.app-1781936056772.png" },
     ],
     links: [
       {
@@ -113,7 +105,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
 
 function RootShell({ children }: { children: ReactNode }) {
   return (
-    <html lang="en">
+    <html lang="es">
       <head>
         <HeadContent />
       </head>
