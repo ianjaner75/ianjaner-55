@@ -104,6 +104,13 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
 });
 
 function RootShell({ children }: { children: ReactNode }) {
+  const isClientSpa =
+    typeof document !== "undefined" && Boolean(document.getElementById("root"));
+
+  if (isClientSpa) {
+    return <>{children}</>;
+  }
+
   return (
     <html lang="es">
       <head>
